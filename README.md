@@ -5,13 +5,11 @@
   <img src="https://img.shields.io/badge/状态-实验还没做完-red?style=flat-square" />
 </p>
 
-<div align="center">
-  <a href="https://liqinglq666.github.io" target="_blank">
-    <img src="./assets/liqing-cat-entrance.jpg" alt="Welcome to My Portfolio" width="800" />
-  </a>
-  <br>
-  <sub><i>⬆️ Click the card to visit my personal website ⬆️</i></sub>
-</div>
+[![Welcome to My Portfolio](./assets/liqing-cat-entrance.jpg)](https://liqinglq666.github.io/)
+
+<p align="center">
+  <sub><a href="https://liqinglq666.github.io/">⬆️ Click the card to visit my personal website ⬆️</a></sub>
+</p>
 
 ---
 
